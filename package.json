@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
+    "deploy": "bun run build && wrangler deploy --name caminho-mais-barato --assets dist --compatibility-date 2026-07-01",
     "preview": "vite preview",
     "test": "vitest run",
     "test:watch": "vitest",

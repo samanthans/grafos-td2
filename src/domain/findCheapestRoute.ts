@@ -43,7 +43,7 @@ function makeLeg(
 ): RouteLeg {
   const litersUsed = distanceKm / trip.efficiencyKmPerLiter;
   const fuelCost = litersUsed * trip.fuelPricePerLiter;
-  const tollCost = graph.getVertex(to)!.toll;
+  const tollCost = to === trip.destination ? 0 : graph.getVertex(to)!.toll;
 
   return {
     from,

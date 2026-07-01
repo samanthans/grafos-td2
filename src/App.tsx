@@ -140,7 +140,7 @@ export function App() {
           <p>
             <strong>Como calculamos:</strong> combustível = distância ÷
             autonomia × preço por litro. O pedágio é cobrado ao entrar em cada
-            capital, incluindo o destino e excluindo a origem.
+            capital intermediária, excluindo a origem e o destino.
           </p>
         </aside>
 
